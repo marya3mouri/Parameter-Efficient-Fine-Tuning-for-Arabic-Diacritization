@@ -1,0 +1,66 @@
+19:11:32 │ INFO     │ ======================================================================
+19:11:32 │ INFO     │ STAGE 0: Data Preparation
+19:11:32 │ INFO     │   Trial        : TRIAL_v1
+19:11:32 │ INFO     │   Outputs dir  : experiments/TRIAL_v1/outputs
+19:11:32 │ INFO     │   Outputs link : outputs → /home/Marya_Amouri/arabic-diacritization-Tashkeel/experiments/TRIAL_v1/outputs
+19:11:32 │ INFO     │   Seed         : 42
+19:11:32 │ INFO     │ ======================================================================
+19:11:32 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 0/81920 MB (0% util)
+19:11:32 │ INFO     │ 
+[1/6] Loading dataset from HuggingFace Hub...
+19:11:33 │ INFO     │ Loading dataset: Misraj/Sadeed_Tashkeela...
+19:11:35 │ INFO     │ ✓ Schema validated: ['filename', 'input', 'output']
+19:11:35 │ INFO     │ ✓ Merged 2 splits: 1042698 + 2485 = 1045183 total examples
+19:11:35 │ INFO     │ 
+[2/6] Filtering and renaming columns...
+19:11:35 │ INFO     │ Filtering 1,045,183 examples...
+19:11:44 │ INFO     │   ... 50,000/1,045,183 checked, 49,951 kept so far
+19:11:53 │ INFO     │   ... 100,000/1,045,183 checked, 99,925 kept so far
+19:12:01 │ INFO     │   ... 150,000/1,045,183 checked, 149,914 kept so far
+19:12:10 │ INFO     │   ... 200,000/1,045,183 checked, 199,890 kept so far
+19:12:19 │ INFO     │   ... 250,000/1,045,183 checked, 249,882 kept so far
+19:12:28 │ INFO     │   ... 300,000/1,045,183 checked, 299,871 kept so far
+19:12:37 │ INFO     │   ... 350,000/1,045,183 checked, 349,852 kept so far
+19:12:46 │ INFO     │   ... 400,000/1,045,183 checked, 399,834 kept so far
+19:12:55 │ INFO     │   ... 450,000/1,045,183 checked, 449,774 kept so far
+19:13:03 │ INFO     │   ... 500,000/1,045,183 checked, 499,701 kept so far
+19:13:12 │ INFO     │   ... 550,000/1,045,183 checked, 549,649 kept so far
+19:13:21 │ INFO     │   ... 600,000/1,045,183 checked, 599,629 kept so far
+19:13:30 │ INFO     │   ... 650,000/1,045,183 checked, 649,601 kept so far
+19:13:39 │ INFO     │   ... 700,000/1,045,183 checked, 699,554 kept so far
+19:13:48 │ INFO     │   ... 750,000/1,045,183 checked, 749,518 kept so far
+19:13:57 │ INFO     │   ... 800,000/1,045,183 checked, 799,472 kept so far
+19:14:05 │ INFO     │   ... 850,000/1,045,183 checked, 849,465 kept so far
+19:14:14 │ INFO     │   ... 900,000/1,045,183 checked, 899,460 kept so far
+19:14:24 │ INFO     │   ... 950,000/1,045,183 checked, 949,444 kept so far
+19:14:33 │ INFO     │   ... 1,000,000/1,045,183 checked, 999,431 kept so far
+19:14:42 │ INFO     │   Violations sample saved: outputs/violations.json
+19:14:42 │ INFO     │ ✓ Filtering complete: 1,044,519/1,045,183 kept  (664 rejected)
+19:14:42 │ INFO     │ 
+[3/6] Creating deterministic splits...
+19:16:58 │ INFO     │ ✓ Splits created — train: 80,000  val: 5,000  test: 5,000
+19:17:00 │ INFO     │ 
+[4/6] Saving splits to disk...
+19:17:00 │ INFO     │   ✓ train split saved → outputs/train_ds  (80,000 examples)
+19:17:00 │ INFO     │   ✓ val   split saved → outputs/val_ds  (5,000 examples)
+19:17:00 │ INFO     │   ✓ test  split saved → outputs/test_ds  (5,000 examples)
+19:17:00 │ INFO     │ 
+[5/6] Running post-split quality checks...
+19:17:00 │ INFO     │ Validating on 200 randomly sampled test examples...
+19:17:00 │ INFO     │   ✓ Check 1/4: non-empty sources
+19:17:00 │ INFO     │   ✓ Check 2/4: diacritics present (100.0% of sample)
+19:17:01 │ INFO     │   ✓ Check 3/4: skeleton match (strip_diacritics(target) == source)
+19:17:01 │ INFO     │   ✓ Check 4/4: source strings are diacritic-free
+19:17:01 │ INFO     │ ✓ All validation checks passed — report: outputs/validation_report.json
+19:17:01 │ INFO     │ 
+[6/6] Generating data card and test files...
+19:17:11 │ INFO     │ ✓ Data card saved: outputs/DATA_CARD.md
+19:17:12 │ INFO     │ ✓ Test sources saved: outputs/sources.txt  (5,000 lines)
+19:17:12 │ INFO     │ ✓ Test references saved: outputs/refs.txt  (5,000 lines)
+19:17:12 │ INFO     │ 
+======================================================================
+19:17:12 │ INFO     │ ✓ STAGE 0 COMPLETE
+19:17:12 │ INFO     │ ======================================================================
+19:17:12 │ INFO     │ 
+Next step: python stage_01_baseline.py
+

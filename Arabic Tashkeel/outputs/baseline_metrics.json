@@ -1,0 +1,14 @@
+{
+  "DER_with_case_ending": 0.6173,
+  "DER_without_case_ending": 0.583,
+  "WER_with_case_ending": 1.0103,
+  "WER_without_case_ending": 1.0103,
+  "tag": "baseline",
+  "n_examples": 10068,
+  "n_aligned": 10068,
+  "alignment_rate": 1.0,
+  "der_with_ce": 0.6173,
+  "der_without_ce": 0.583,
+  "wer_with_ce": 1.0103,
+  "wer_without_ce": 1.0103
+}

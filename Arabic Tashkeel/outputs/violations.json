@@ -1,0 +1,701 @@
+[
+  {
+    "reason": "null_value",
+    "index": 806,
+    "src_type": "str",
+    "tgt_type": "NoneType"
+  },
+  {
+    "reason": "too_short",
+    "index": 974,
+    "src_len": 7,
+    "tgt_len": 10,
+    "source_preview": "ثانيا: "
+  },
+  {
+    "reason": "too_short",
+    "index": 1098,
+    "src_len": 14,
+    "tgt_len": 19,
+    "source_preview": "المادة 210) : "
+  },
+  {
+    "reason": "too_short",
+    "index": 1237,
+    "src_len": 6,
+    "tgt_len": 9,
+    "source_preview": "مثلا: "
+  },
+  {
+    "reason": "too_short",
+    "index": 1520,
+    "src_len": 12,
+    "tgt_len": 17,
+    "source_preview": "المادة 358) "
+  },
+  {
+    "reason": "too_short",
+    "index": 1583,
+    "src_len": 12,
+    "tgt_len": 17,
+    "source_preview": "المادة 267) "
+  },
+  {
+    "reason": "too_short",
+    "index": 1891,
+    "src_len": 7,
+    "tgt_len": 10,
+    "source_preview": "ثالثا: "
+  },
+  {
+    "reason": "too_short",
+    "index": 1966,
+    "src_len": 12,
+    "tgt_len": 17,
+    "source_preview": "المادة 317) "
+  },
+  {
+    "reason": "too_short",
+    "index": 2102,
+    "src_len": 10,
+    "tgt_len": 16,
+    "source_preview": "مثال ذلك: "
+  },
+  {
+    "reason": "too_short",
+    "index": 5016,
+    "src_len": 13,
+    "tgt_len": 21,
+    "source_preview": "فراجعه هناك.\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 5057,
+    "src_len": 11,
+    "tgt_len": 18,
+    "source_preview": "الهندية) .\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 8335,
+    "src_len": 7,
+    "tgt_len": 10,
+    "source_preview": "بالغا، "
+  },
+  {
+    "reason": "too_short",
+    "index": 11830,
+    "src_len": 14,
+    "tgt_len": 19,
+    "source_preview": "المادة (73 1) "
+  },
+  {
+    "reason": "too_short",
+    "index": 12535,
+    "src_len": 8,
+    "tgt_len": 12,
+    "source_preview": "وخامسا) "
+  },
+  {
+    "reason": "too_short",
+    "index": 14203,
+    "src_len": 14,
+    "tgt_len": 22,
+    "source_preview": "رد المحتار) .\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 20372,
+    "src_len": 14,
+    "tgt_len": 22,
+    "source_preview": "الوجه الثالث: "
+  },
+  {
+    "reason": "too_short",
+    "index": 20888,
+    "src_len": 10,
+    "tgt_len": 16,
+    "source_preview": "وهي اليد؛ "
+  },
+  {
+    "reason": "too_short",
+    "index": 21322,
+    "src_len": 7,
+    "tgt_len": 12,
+    "source_preview": "الأول: "
+  },
+  {
+    "reason": "too_short",
+    "index": 21490,
+    "src_len": 9,
+    "tgt_len": 13,
+    "source_preview": "والثاني: "
+  },
+  {
+    "reason": "too_short",
+    "index": 24007,
+    "src_len": 6,
+    "tgt_len": 9,
+    "source_preview": "أقول: "
+  },
+  {
+    "reason": "too_short",
+    "index": 24123,
+    "src_len": 6,
+    "tgt_len": 9,
+    "source_preview": "فروع) "
+  },
+  {
+    "reason": "too_short",
+    "index": 26320,
+    "src_len": 14,
+    "tgt_len": 25,
+    "source_preview": "قوله والتخصر) "
+  },
+  {
+    "reason": "too_short",
+    "index": 26540,
+    "src_len": 14,
+    "tgt_len": 24,
+    "source_preview": "حيث يكبر فيه) "
+  },
+  {
+    "reason": "too_short",
+    "index": 27458,
+    "src_len": 7,
+    "tgt_len": 11,
+    "source_preview": "أربعا؛ "
+  },
+  {
+    "reason": "too_short",
+    "index": 27649,
+    "src_len": 9,
+    "tgt_len": 14,
+    "source_preview": "فيه نظر؛ "
+  },
+  {
+    "reason": "too_short",
+    "index": 29910,
+    "src_len": 6,
+    "tgt_len": 9,
+    "source_preview": "يعني: "
+  },
+  {
+    "reason": "too_short",
+    "index": 34172,
+    "src_len": 13,
+    "tgt_len": 20,
+    "source_preview": "وفي المعراج: "
+  },
+  {
+    "reason": "too_short",
+    "index": 34445,
+    "src_len": 13,
+    "tgt_len": 20,
+    "source_preview": "وفي الذخيرة: "
+  },
+  {
+    "reason": "too_short",
+    "index": 34721,
+    "src_len": 14,
+    "tgt_len": 21,
+    "source_preview": "قال في النهر: "
+  },
+  {
+    "reason": "too_short",
+    "index": 35078,
+    "src_len": 10,
+    "tgt_len": 16,
+    "source_preview": "ولو قالت: "
+  },
+  {
+    "reason": "too_short",
+    "index": 35143,
+    "src_len": 7,
+    "tgt_len": 12,
+    "source_preview": "طلقها، "
+  },
+  {
+    "reason": "too_short",
+    "index": 36769,
+    "src_len": 4,
+    "tgt_len": 6,
+    "source_preview": "أي: "
+  },
+  {
+    "reason": "too_short",
+    "index": 36846,
+    "src_len": 8,
+    "tgt_len": 12,
+    "source_preview": "السادس: "
+  },
+  {
+    "reason": "too_short",
+    "index": 36874,
+    "src_len": 6,
+    "tgt_len": 9,
+    "source_preview": "وقيل: "
+  },
+  {
+    "reason": "too_short",
+    "index": 38809,
+    "src_len": 13,
+    "tgt_len": 20,
+    "source_preview": "وفي البدائع: "
+  },
+  {
+    "reason": "too_short",
+    "index": 41347,
+    "src_len": 12,
+    "tgt_len": 18,
+    "source_preview": "في البناية.\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 42253,
+    "src_len": 5,
+    "tgt_len": 8,
+    "source_preview": "قلت: "
+  },
+  {
+    "reason": "too_short",
+    "index": 42587,
+    "src_len": 9,
+    "tgt_len": 15,
+    "source_preview": "فإن قلت: "
+  },
+  {
+    "reason": "too_short",
+    "index": 42822,
+    "src_len": 12,
+    "tgt_len": 14,
+    "source_preview": "وفي (15/15)\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 43839,
+    "src_len": 9,
+    "tgt_len": 14,
+    "source_preview": "السادسة: "
+  },
+  {
+    "reason": "too_short",
+    "index": 43885,
+    "src_len": 14,
+    "tgt_len": 23,
+    "source_preview": "قوله والجنون) "
+  },
+  {
+    "reason": "too_short",
+    "index": 47359,
+    "src_len": 13,
+    "tgt_len": 16,
+    "source_preview": "وإذا (18/49)\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 47537,
+    "src_len": 8,
+    "tgt_len": 11,
+    "source_preview": "الثاني: "
+  },
+  {
+    "reason": "too_short",
+    "index": 48015,
+    "src_len": 7,
+    "tgt_len": 11,
+    "source_preview": "فائدة) "
+  },
+  {
+    "reason": "too_short",
+    "index": 48159,
+    "src_len": 8,
+    "tgt_len": 13,
+    "source_preview": "ثم قال: "
+  },
+  {
+    "reason": "too_short",
+    "index": 48250,
+    "src_len": 12,
+    "tgt_len": 20,
+    "source_preview": "قال الرملي: "
+  },
+  {
+    "reason": "too_short",
+    "index": 48552,
+    "src_len": 13,
+    "tgt_len": 22,
+    "source_preview": "قوله والشرط) "
+  },
+  {
+    "reason": "too_short",
+    "index": 48739,
+    "src_len": 9,
+    "tgt_len": 13,
+    "source_preview": "إلى هنا.\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 49765,
+    "src_len": 9,
+    "tgt_len": 14,
+    "source_preview": "الثالثة: "
+  },
+  {
+    "reason": "too_short",
+    "index": 51109,
+    "src_len": 13,
+    "tgt_len": 22,
+    "source_preview": "وأما عندهما؛ "
+  },
+  {
+    "reason": "too_short",
+    "index": 53572,
+    "src_len": 5,
+    "tgt_len": 8,
+    "source_preview": "فصل) "
+  },
+  {
+    "reason": "too_short",
+    "index": 55265,
+    "src_len": 9,
+    "tgt_len": 15,
+    "source_preview": "دراهمهم.\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 63176,
+    "src_len": 10,
+    "tgt_len": 16,
+    "source_preview": "قيل عليه: "
+  },
+  {
+    "reason": "too_short",
+    "index": 66538,
+    "src_len": 10,
+    "tgt_len": 17,
+    "source_preview": "لأنه كان) "
+  },
+  {
+    "reason": "too_short",
+    "index": 66884,
+    "src_len": 5,
+    "tgt_len": 8,
+    "source_preview": "فرع) "
+  },
+  {
+    "reason": "too_short",
+    "index": 67593,
+    "src_len": 12,
+    "tgt_len": 19,
+    "source_preview": "واسم الإله) "
+  },
+  {
+    "reason": "too_short",
+    "index": 68073,
+    "src_len": 13,
+    "tgt_len": 22,
+    "source_preview": "وسن الترتيب) "
+  },
+  {
+    "reason": "too_short",
+    "index": 68242,
+    "src_len": 14,
+    "tgt_len": 23,
+    "source_preview": "كما يفعل إلخ) "
+  },
+  {
+    "reason": "too_short",
+    "index": 68653,
+    "src_len": 7,
+    "tgt_len": 11,
+    "source_preview": "خاتمة) "
+  },
+  {
+    "reason": "too_short",
+    "index": 69688,
+    "src_len": 14,
+    "tgt_len": 21,
+    "source_preview": "مع التفريق) ؛ "
+  },
+  {
+    "reason": "too_short",
+    "index": 70105,
+    "src_len": 12,
+    "tgt_len": 19,
+    "source_preview": "ثلاث خطوات) "
+  },
+  {
+    "reason": "too_short",
+    "index": 73905,
+    "src_len": 12,
+    "tgt_len": 21,
+    "source_preview": "ولو مترددا) "
+  },
+  {
+    "reason": "too_short",
+    "index": 77376,
+    "src_len": 14,
+    "tgt_len": 23,
+    "source_preview": "أما كونها له؛ "
+  },
+  {
+    "reason": "too_short",
+    "index": 78465,
+    "src_len": 13,
+    "tgt_len": 20,
+    "source_preview": "له في الجحد؛ "
+  },
+  {
+    "reason": "too_short",
+    "index": 80552,
+    "src_len": 14,
+    "tgt_len": 23,
+    "source_preview": "أي المسجد أي: "
+  },
+  {
+    "reason": "too_short",
+    "index": 80745,
+    "src_len": 9,
+    "tgt_len": 14,
+    "source_preview": "فإن قيل: "
+  },
+  {
+    "reason": "too_short",
+    "index": 81993,
+    "src_len": 14,
+    "tgt_len": 23,
+    "source_preview": "فاستدامه إلخ) "
+  },
+  {
+    "reason": "too_short",
+    "index": 82056,
+    "src_len": 11,
+    "tgt_len": 20,
+    "source_preview": "إلا ببينة.\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 85189,
+    "src_len": 5,
+    "tgt_len": 8,
+    "source_preview": "إلخ) "
+  },
+  {
+    "reason": "too_short",
+    "index": 88471,
+    "src_len": 5,
+    "tgt_len": 8,
+    "source_preview": "فسخ) "
+  },
+  {
+    "reason": "too_short",
+    "index": 88615,
+    "src_len": 8,
+    "tgt_len": 12,
+    "source_preview": "والخام) "
+  },
+  {
+    "reason": "too_short",
+    "index": 88893,
+    "src_len": 12,
+    "tgt_len": 21,
+    "source_preview": "وللمثل إلخ) "
+  },
+  {
+    "reason": "too_short",
+    "index": 89083,
+    "src_len": 9,
+    "tgt_len": 14,
+    "source_preview": "الإقرار) "
+  },
+  {
+    "reason": "too_short",
+    "index": 95817,
+    "src_len": 14,
+    "tgt_len": 22,
+    "source_preview": "تكبير البروز، "
+  },
+  {
+    "reason": "too_short",
+    "index": 99434,
+    "src_len": 6,
+    "tgt_len": 9,
+    "source_preview": "فقال: "
+  },
+  {
+    "reason": "too_short",
+    "index": 108350,
+    "src_len": 9,
+    "tgt_len": 14,
+    "source_preview": "ابن رشد: "
+  },
+  {
+    "reason": "too_short",
+    "index": 109245,
+    "src_len": 9,
+    "tgt_len": 16,
+    "source_preview": "المتيطي: "
+  },
+  {
+    "reason": "too_short",
+    "index": 125271,
+    "src_len": 12,
+    "tgt_len": 19,
+    "source_preview": "فيما يقرضه؛ "
+  },
+  {
+    "reason": "too_short",
+    "index": 127934,
+    "src_len": 9,
+    "tgt_len": 16,
+    "source_preview": "مستقبلة، "
+  },
+  {
+    "reason": "too_short",
+    "index": 141279,
+    "src_len": 6,
+    "tgt_len": 10,
+    "source_preview": "وبعد: "
+  },
+  {
+    "reason": "too_short",
+    "index": 142117,
+    "src_len": 7,
+    "tgt_len": 10,
+    "source_preview": "فصل) : "
+  },
+  {
+    "reason": "too_short",
+    "index": 144626,
+    "src_len": 6,
+    "tgt_len": 11,
+    "source_preview": "تتمة) "
+  },
+  {
+    "reason": "too_short",
+    "index": 145480,
+    "src_len": 7,
+    "tgt_len": 13,
+    "source_preview": "وتصدق) "
+  },
+  {
+    "reason": "too_short",
+    "index": 147588,
+    "src_len": 11,
+    "tgt_len": 19,
+    "source_preview": "أو حيضتين، "
+  },
+  {
+    "reason": "too_short",
+    "index": 148376,
+    "src_len": 10,
+    "tgt_len": 15,
+    "source_preview": "وإذا قال: "
+  },
+  {
+    "reason": "too_short",
+    "index": 149177,
+    "src_len": 14,
+    "tgt_len": 22,
+    "source_preview": "والجروح قصاص} "
+  },
+  {
+    "reason": "too_short",
+    "index": 151563,
+    "src_len": 6,
+    "tgt_len": 10,
+    "source_preview": "وسكت) "
+  },
+  {
+    "reason": "too_short",
+    "index": 152253,
+    "src_len": 7,
+    "tgt_len": 11,
+    "source_preview": "ولعان) "
+  },
+  {
+    "reason": "too_short",
+    "index": 152412,
+    "src_len": 10,
+    "tgt_len": 17,
+    "source_preview": "ورهن معه) "
+  },
+  {
+    "reason": "too_short",
+    "index": 153263,
+    "src_len": 9,
+    "tgt_len": 13,
+    "source_preview": "فائدة) : "
+  },
+  {
+    "reason": "too_short",
+    "index": 153593,
+    "src_len": 12,
+    "tgt_len": 18,
+    "source_preview": "والموصى له) "
+  },
+  {
+    "reason": "too_short",
+    "index": 153603,
+    "src_len": 10,
+    "tgt_len": 17,
+    "source_preview": "من الجيد، "
+  },
+  {
+    "reason": "too_short",
+    "index": 153821,
+    "src_len": 10,
+    "tgt_len": 16,
+    "source_preview": "والتهذيب، "
+  },
+  {
+    "reason": "too_short",
+    "index": 158242,
+    "src_len": 10,
+    "tgt_len": 15,
+    "source_preview": "كان قاصا.\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 160690,
+    "src_len": 11,
+    "tgt_len": 13,
+    "source_preview": "كم (3/433)\n"
+  },
+  {
+    "reason": "too_short",
+    "index": 161587,
+    "src_len": 9,
+    "tgt_len": 14,
+    "source_preview": "التنظيف، "
+  },
+  {
+    "reason": "too_short",
+    "index": 162841,
+    "src_len": 13,
+    "tgt_len": 21,
+    "source_preview": "هو خطأ ظاهر، "
+  },
+  {
+    "reason": "too_short",
+    "index": 164676,
+    "src_len": 14,
+    "tgt_len": 22,
+    "source_preview": "أو نوى فراقه، "
+  },
+  {
+    "reason": "too_short",
+    "index": 170324,
+    "src_len": 14,
+    "tgt_len": 23,
+    "source_preview": "ولو باع نخلة) "
+  },
+  {
+    "reason": "too_short",
+    "index": 175019,
+    "src_len": 5,
+    "tgt_len": 8,
+    "source_preview": "فرع: "
+  }
+]

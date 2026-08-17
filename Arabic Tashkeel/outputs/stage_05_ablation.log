@@ -1,0 +1,478 @@
+19:27:21 │ INFO     │ ================================================================================
+19:27:21 │ INFO     │ STAGE 5: INTEGRATED LoRA RANK & DATA SCALE ABLATION SUITE
+19:27:21 │ INFO     │ Base Model      : UBC-NLP/AraT5v2-base-1024
+19:27:21 │ INFO     │ Target Ranks    : [8, 16]
+19:27:21 │ INFO     │ Data Slices     : ['5000', '20000', 'full']
+19:27:21 │ INFO     │ Device          : cuda
+19:27:21 │ INFO     │ TARGET_MODULES  : ['q', 'v']  (constant across all cells)
+19:27:21 │ INFO     │ NUM_EPOCHS      : 3
+19:27:21 │ INFO     │ MAX_SRC_LEN     : 512
+19:27:21 │ INFO     │ MAX_TGT_LEN     : 512
+19:27:21 │ INFO     │ ================================================================================
+19:27:21 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 6/81920 MB (0% util)
+19:27:21 │ INFO     │ 
+Loading workspace splits from disk...
+19:27:21 │ INFO     │   train_ds_master : 80,000 examples
+19:27:21 │ INFO     │   val_ds          : 5,000 examples
+19:27:23 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=5000 (5,000)
+────────────────────────────────────────────────────────────────────────────────
+19:27:24 │ INFO     │   LR schedule : steps/epoch=157  total=471  warmup=47 (10 %)
+19:32:45 │ INFO     │ ================================================================================
+19:32:45 │ INFO     │ STAGE 5: INTEGRATED LoRA RANK & DATA SCALE ABLATION SUITE
+19:32:45 │ INFO     │ Base Model      : UBC-NLP/AraT5v2-base-1024
+19:32:45 │ INFO     │ Target Ranks    : [8, 16]
+19:32:45 │ INFO     │ Data Slices     : ['5000', '20000', 'full']
+19:32:45 │ INFO     │ Device          : cuda
+19:32:45 │ INFO     │ TARGET_MODULES  : ['q', 'v']  (constant across all cells)
+19:32:45 │ INFO     │ NUM_EPOCHS      : 3
+19:32:45 │ INFO     │ MAX_SRC_LEN     : 512
+19:32:45 │ INFO     │ MAX_TGT_LEN     : 512
+19:32:45 │ INFO     │ ================================================================================
+19:32:45 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 6/81920 MB (0% util)
+19:32:45 │ INFO     │ 
+Loading workspace splits from disk...
+19:32:45 │ INFO     │   train_ds_master : 80,000 examples
+19:32:45 │ INFO     │   val_ds          : 5,000 examples
+19:32:46 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=5000 (5,000)
+────────────────────────────────────────────────────────────────────────────────
+19:32:47 │ INFO     │   LR schedule : steps/epoch=157  total=471  warmup=47 (10 %)
+19:37:34 │ INFO     │ Running formal evaluation via framework inference pipeline...
+19:49:57 │ INFO     │ ================================================================================
+19:49:57 │ INFO     │ STAGE 5: INTEGRATED LoRA RANK & DATA SCALE ABLATION SUITE
+19:49:57 │ INFO     │ Base Model      : UBC-NLP/AraT5v2-base-1024
+19:49:57 │ INFO     │ Target Ranks    : [8, 16]
+19:49:57 │ INFO     │ Data Slices     : ['20000', 'full']
+19:49:57 │ INFO     │ Device          : cuda
+19:49:57 │ INFO     │ TARGET_MODULES  : ['q', 'v']  (constant across all cells)
+19:49:57 │ INFO     │ NUM_EPOCHS      : 3
+19:49:57 │ INFO     │ MAX_SRC_LEN     : 512
+19:49:57 │ INFO     │ MAX_TGT_LEN     : 512
+19:49:57 │ INFO     │ ================================================================================
+19:49:57 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 6/81920 MB (0% util)
+19:49:57 │ INFO     │ 
+Loading workspace splits from disk...
+19:49:57 │ INFO     │   train_ds_master : 80,000 examples
+19:49:57 │ INFO     │   val_ds          : 5,000 examples
+19:49:58 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=20000 (20,000)
+────────────────────────────────────────────────────────────────────────────────
+19:50:02 │ INFO     │   LR schedule : steps/epoch=79  total=237  warmup=24 (10 %)
+19:51:42 │ INFO     │ ================================================================================
+19:51:42 │ INFO     │ STAGE 5: INTEGRATED LoRA RANK & DATA SCALE ABLATION SUITE
+19:51:42 │ INFO     │ Base Model      : UBC-NLP/AraT5v2-base-1024
+19:51:42 │ INFO     │ Target Ranks    : [8, 16]
+19:51:42 │ INFO     │ Data Slices     : ['20000', 'full']
+19:51:42 │ INFO     │ Device          : cuda
+19:51:42 │ INFO     │ TARGET_MODULES  : ['q', 'v']  (constant across all cells)
+19:51:42 │ INFO     │ NUM_EPOCHS      : 3
+19:51:42 │ INFO     │ MAX_SRC_LEN     : 512
+19:51:42 │ INFO     │ MAX_TGT_LEN     : 512
+19:51:42 │ INFO     │ ================================================================================
+19:51:42 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 6/81920 MB (0% util)
+19:51:42 │ INFO     │ 
+Loading workspace splits from disk...
+19:51:42 │ INFO     │   train_ds_master : 80,000 examples
+19:51:42 │ INFO     │   val_ds          : 5,000 examples
+19:51:43 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=20000 (20,000)
+────────────────────────────────────────────────────────────────────────────────
+19:51:43 │ INFO     │   LR schedule : steps/epoch=79  total=237  warmup=24 (10 %)
+19:55:45 │ INFO     │ ================================================================================
+19:55:45 │ INFO     │ STAGE 5: INTEGRATED LoRA RANK & DATA SCALE ABLATION SUITE
+19:55:45 │ INFO     │ Base Model      : UBC-NLP/AraT5v2-base-1024
+19:55:45 │ INFO     │ Target Ranks    : [8, 16]
+19:55:45 │ INFO     │ Data Slices     : ['20000', 'full']
+19:55:45 │ INFO     │ Device          : cuda
+19:55:45 │ INFO     │ TARGET_MODULES  : ['q', 'v']  (constant across all cells)
+19:55:45 │ INFO     │ NUM_EPOCHS      : 3
+19:55:45 │ INFO     │ MAX_SRC_LEN     : 512
+19:55:45 │ INFO     │ MAX_TGT_LEN     : 512
+19:55:45 │ INFO     │ ================================================================================
+19:55:45 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 6/81920 MB (0% util)
+19:55:46 │ INFO     │ 
+Loading workspace splits from disk...
+19:55:46 │ INFO     │   train_ds_master : 80,000 examples
+19:55:46 │ INFO     │   val_ds          : 5,000 examples
+19:55:47 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=20000 (20,000)
+────────────────────────────────────────────────────────────────────────────────
+19:55:47 │ INFO     │   LR schedule : steps/epoch=625  total=1875  warmup=188 (10 %)
+20:09:45 │ INFO     │ Running formal evaluation via framework inference pipeline...
+20:29:29 │ INFO     │   Predictions saved → outputs/lora_r8_20000_test_preds.txt
+20:31:41 │ INFO     │ Alignment (strict): 447/10068 (4.4%)  │  9621 relaxed-mismatches
+20:31:42 │ INFO     │ 
+Computing metrics (lora_r8_20000)...
+20:33:54 │ INFO     │ Alignment (strict): 447/10068 (4.4%)  │  9621 relaxed-mismatches
+20:33:54 │ INFO     │   Computing DER with case endings...
+20:33:55 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Kasra              |Fatha               — falling back to Levenshtein DER
+20:33:59 │ INFO     │   Computing DER without case endings...
+20:34:01 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Kasra              |Fatha               — falling back to Levenshtein DER
+20:34:05 │ INFO     │   Computing WER with case endings (aligned subset)...
+20:34:06 │ INFO     │   Computing WER without case endings (aligned subset)...
+20:34:08 │ INFO     │ ✓ Metrics saved: outputs/lora_r8_20000_metrics.json
+20:34:08 │ INFO     │ 
+------------------------------------------------------------
+20:34:08 │ INFO     │   LORA_R8_20000
+20:34:08 │ INFO     │ ------------------------------------------------------------
+20:34:08 │ INFO     │   Examples : 10,068  (aligned: 10,068)
+20:34:08 │ INFO     │   Alignment: 100.0%
+20:34:08 │ INFO     │ 
+20:34:08 │ INFO     │   │ Metric              │ With CE │ Without CE │
+20:34:08 │ INFO     │   ├─────────────────────┼─────────┼────────────┤
+20:34:08 │ INFO     │   │ DER (↓ better)      │ 1.5086  │   1.5086    │
+20:34:08 │ INFO     │   │ WER (↓ better)      │ 1.4679  │   1.4348    │
+20:34:08 │ INFO     │   └─────────────────────┴─────────┴────────────┘
+
+20:34:08 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=full (80,000)
+────────────────────────────────────────────────────────────────────────────────
+20:34:23 │ INFO     │   LR schedule : steps/epoch=2500  total=7500  warmup=750 (10 %)
+21:16:56 │ INFO     │ ================================================================================
+21:16:56 │ INFO     │ STAGE 5: INTEGRATED LoRA RANK & DATA SCALE ABLATION SUITE
+21:16:56 │ INFO     │ Base Model      : UBC-NLP/AraT5v2-base-1024
+21:16:56 │ INFO     │ Target Ranks    : [8]
+21:16:56 │ INFO     │ Data Slices     : ['full']
+21:16:56 │ INFO     │ Device          : cuda
+21:16:56 │ INFO     │ TARGET_MODULES  : ['q', 'v']  (constant across all cells)
+21:16:56 │ INFO     │ NUM_EPOCHS      : 3
+21:16:56 │ INFO     │ MAX_SRC_LEN     : 512
+21:16:56 │ INFO     │ MAX_TGT_LEN     : 512
+21:16:56 │ INFO     │ ================================================================================
+21:16:56 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 6/81920 MB (0% util)
+21:16:56 │ INFO     │ 
+Loading workspace splits from disk...
+21:16:56 │ INFO     │   train_ds_master : 80,000 examples
+21:16:56 │ INFO     │   val_ds          : 5,000 examples
+21:16:57 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=full (80,000)
+────────────────────────────────────────────────────────────────────────────────
+21:16:57 │ INFO     │   LR schedule : steps/epoch=2500  total=7500  warmup=750 (10 %)
+21:18:44 │ INFO     │ ================================================================================
+21:18:44 │ INFO     │ STAGE 5: INTEGRATED LoRA RANK & DATA SCALE ABLATION SUITE
+21:18:44 │ INFO     │ Base Model      : UBC-NLP/AraT5v2-base-1024
+21:18:44 │ INFO     │ Target Ranks    : [8]
+21:18:44 │ INFO     │ Data Slices     : ['full']
+21:18:44 │ INFO     │ Device          : cuda
+21:18:44 │ INFO     │ TARGET_MODULES  : ['q', 'v']  (constant across all cells)
+21:18:44 │ INFO     │ NUM_EPOCHS      : 3
+21:18:44 │ INFO     │ MAX_SRC_LEN     : 512
+21:18:44 │ INFO     │ MAX_TGT_LEN     : 512
+21:18:44 │ INFO     │ ================================================================================
+21:18:44 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 6/81920 MB (0% util)
+21:18:44 │ INFO     │ 
+Loading workspace splits from disk...
+21:18:44 │ INFO     │   train_ds_master : 80,000 examples
+21:18:44 │ INFO     │   val_ds          : 5,000 examples
+21:18:45 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=full (80,000)
+────────────────────────────────────────────────────────────────────────────────
+21:18:45 │ INFO     │   LR schedule : steps/epoch=2500  total=7500  warmup=750 (10 %)
+21:24:55 │ INFO     │ ================================================================================
+21:24:55 │ INFO     │ STAGE 5: INTEGRATED LoRA RANK & DATA SCALE ABLATION SUITE
+21:24:55 │ INFO     │ Base Model      : UBC-NLP/AraT5v2-base-1024
+21:24:55 │ INFO     │ Target Ranks    : [8, 16]
+21:24:55 │ INFO     │ Data Slices     : ['5000', '20000', 'full']
+21:24:55 │ INFO     │ Device          : cuda
+21:24:55 │ INFO     │ TARGET_MODULES  : ['q', 'v']  (constant across all cells)
+21:24:55 │ INFO     │ NUM_EPOCHS      : 3
+21:24:55 │ INFO     │ MAX_SRC_LEN     : 512
+21:24:55 │ INFO     │ MAX_TGT_LEN     : 512
+21:24:55 │ INFO     │ ================================================================================
+21:24:55 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 6/81920 MB (0% util)
+21:24:55 │ INFO     │ 
+Loading workspace splits from disk...
+21:24:55 │ INFO     │   train_ds_master : 80,000 examples
+21:24:55 │ INFO     │   val_ds          : 5,000 examples
+21:24:56 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=5000 (5,000)
+────────────────────────────────────────────────────────────────────────────────
+21:24:56 │ INFO     │   LR schedule : steps/epoch=157  total=471  warmup=47 (10 %)
+21:29:40 │ INFO     │ Running formal evaluation via framework inference pipeline...
+21:49:05 │ INFO     │   Predictions saved → outputs/lora_r8_5000_test_preds.txt
+21:51:48 │ INFO     │ Alignment (strict): 129/10068 (1.3%)  │  9939 relaxed-mismatches
+21:51:48 │ INFO     │ 
+Computing metrics (lora_r8_5000)...
+21:54:32 │ INFO     │ Alignment (strict): 129/10068 (1.3%)  │  9939 relaxed-mismatches
+21:54:32 │ INFO     │   Computing DER with case endings...
+21:54:34 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Damma              |Damma               — falling back to Levenshtein DER
+21:54:38 │ INFO     │   Computing DER without case endings...
+21:54:39 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Damma              |Damma               — falling back to Levenshtein DER
+21:54:44 │ INFO     │   Computing WER with case endings (aligned subset)...
+21:54:45 │ INFO     │   Computing WER without case endings (aligned subset)...
+21:54:47 │ INFO     │ ✓ Metrics saved: outputs/lora_r8_5000_metrics.json
+21:54:47 │ INFO     │ 
+------------------------------------------------------------
+21:54:47 │ INFO     │   LORA_R8_5000
+21:54:47 │ INFO     │ ------------------------------------------------------------
+21:54:47 │ INFO     │   Examples : 10,068  (aligned: 10,068)
+21:54:47 │ INFO     │   Alignment: 100.0%
+21:54:47 │ INFO     │ 
+21:54:47 │ INFO     │   │ Metric              │ With CE │ Without CE │
+21:54:47 │ INFO     │   ├─────────────────────┼─────────┼────────────┤
+21:54:47 │ INFO     │   │ DER (↓ better)      │ 2.0790  │   2.0790    │
+21:54:47 │ INFO     │   │ WER (↓ better)      │ 1.8589  │   1.8122    │
+21:54:47 │ INFO     │   └─────────────────────┴─────────┴────────────┘
+
+21:54:47 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=20000 (20,000)
+────────────────────────────────────────────────────────────────────────────────
+21:54:47 │ INFO     │   LR schedule : steps/epoch=625  total=1875  warmup=188 (10 %)
+22:06:57 │ INFO     │ ================================================================================
+22:06:57 │ INFO     │ STAGE 5: INTEGRATED LoRA RANK & DATA SCALE ABLATION SUITE
+22:06:57 │ INFO     │ Base Model      : UBC-NLP/AraT5v2-base-1024
+22:06:57 │ INFO     │ Target Ranks    : [8, 16]
+22:06:57 │ INFO     │ Data Slices     : ['5000', '20000', 'full']
+22:06:57 │ INFO     │ Device          : cuda
+22:06:57 │ INFO     │ TARGET_MODULES  : ['q', 'v']  (constant across all cells)
+22:06:57 │ INFO     │ NUM_EPOCHS      : 3
+22:06:57 │ INFO     │ MAX_SRC_LEN     : 512
+22:06:57 │ INFO     │ MAX_TGT_LEN     : 512
+22:06:57 │ INFO     │ ================================================================================
+22:06:58 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 6/81920 MB (0% util)
+22:06:58 │ INFO     │ 
+Loading workspace splits from disk...
+22:06:58 │ INFO     │   train_ds_master : 80,000 examples
+22:06:58 │ INFO     │   val_ds          : 5,000 examples
+22:06:59 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=5000 (5,000)
+────────────────────────────────────────────────────────────────────────────────
+22:06:59 │ INFO     │   LR schedule : steps/epoch=157  total=471  warmup=47 (10 %)
+22:11:43 │ INFO     │ Running formal evaluation via framework inference pipeline...
+22:33:51 │ INFO     │   Predictions saved → outputs/lora_r8_5000_test_preds.txt
+22:35:32 │ INFO     │ Alignment (strict): 150/10068 (1.5%)  │  9918 relaxed-mismatches
+22:35:32 │ INFO     │ 
+Computing metrics (lora_r8_5000)...
+22:37:13 │ INFO     │ Alignment (strict): 150/10068 (1.5%)  │  9918 relaxed-mismatches
+22:37:13 │ INFO     │   Computing DER with case endings...
+22:37:15 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Shaddah            |Fatha              |Fatha               — falling back to Levenshtein DER
+22:37:18 │ INFO     │   Computing DER without case endings...
+22:37:20 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Shaddah            |Fatha              |Fatha               — falling back to Levenshtein DER
+22:37:24 │ INFO     │   Computing WER with case endings (aligned subset)...
+22:37:25 │ INFO     │   Computing WER without case endings (aligned subset)...
+22:37:27 │ INFO     │ ✓ Metrics saved: outputs/lora_r8_5000_metrics.json
+22:37:27 │ INFO     │ 
+------------------------------------------------------------
+22:37:27 │ INFO     │   LORA_R8_5000
+22:37:27 │ INFO     │ ------------------------------------------------------------
+22:37:27 │ INFO     │   Examples : 10,068  (aligned: 10,068)
+22:37:27 │ INFO     │   Alignment: 100.0%
+22:37:27 │ INFO     │ 
+22:37:27 │ INFO     │   │ Metric              │ With CE │ Without CE │
+22:37:27 │ INFO     │   ├─────────────────────┼─────────┼────────────┤
+22:37:27 │ INFO     │   │ DER (↓ better)      │ 1.3622  │   1.3622    │
+22:37:27 │ INFO     │   │ WER (↓ better)      │ 1.2811  │   1.2351    │
+22:37:27 │ INFO     │   └─────────────────────┴─────────┴────────────┘
+
+22:37:27 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=20000 (20,000)
+────────────────────────────────────────────────────────────────────────────────
+22:37:27 │ INFO     │   LR schedule : steps/epoch=625  total=1875  warmup=188 (10 %)
+22:51:20 │ INFO     │ Running formal evaluation via framework inference pipeline...
+23:13:30 │ INFO     │   Predictions saved → outputs/lora_r8_20000_test_preds.txt
+23:14:53 │ INFO     │ Alignment (strict): 583/10068 (5.8%)  │  9485 relaxed-mismatches
+23:14:53 │ INFO     │ 
+Computing metrics (lora_r8_20000)...
+23:16:16 │ INFO     │ Alignment (strict): 583/10068 (5.8%)  │  9485 relaxed-mismatches
+23:16:16 │ INFO     │   Computing DER with case endings...
+23:16:17 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Kasra              |Kasra               — falling back to Levenshtein DER
+23:16:21 │ INFO     │   Computing DER without case endings...
+23:16:23 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Kasra              |Kasra               — falling back to Levenshtein DER
+23:16:27 │ INFO     │   Computing WER with case endings (aligned subset)...
+23:16:28 │ INFO     │   Computing WER without case endings (aligned subset)...
+23:16:29 │ INFO     │ ✓ Metrics saved: outputs/lora_r8_20000_metrics.json
+23:16:29 │ INFO     │ 
+------------------------------------------------------------
+23:16:29 │ INFO     │   LORA_R8_20000
+23:16:29 │ INFO     │ ------------------------------------------------------------
+23:16:29 │ INFO     │   Examples : 10,068  (aligned: 10,068)
+23:16:29 │ INFO     │   Alignment: 100.0%
+23:16:29 │ INFO     │ 
+23:16:29 │ INFO     │   │ Metric              │ With CE │ Without CE │
+23:16:29 │ INFO     │   ├─────────────────────┼─────────┼────────────┤
+23:16:29 │ INFO     │   │ DER (↓ better)      │ 0.9872  │   0.9872    │
+23:16:29 │ INFO     │   │ WER (↓ better)      │ 0.9761  │   0.9396    │
+23:16:29 │ INFO     │   └─────────────────────┴─────────┴────────────┘
+
+23:16:29 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=8  alpha=16  target_modules=['q', 'v']  data=full (80,000)
+────────────────────────────────────────────────────────────────────────────────
+23:16:29 │ INFO     │   LR schedule : steps/epoch=2500  total=7500  warmup=750 (10 %)
+00:06:56 │ INFO     │ Running formal evaluation via framework inference pipeline...
+00:29:41 │ INFO     │   Predictions saved → outputs/lora_r8_full_test_preds.txt
+00:30:36 │ INFO     │ Alignment (strict): 2914/10068 (28.9%)  │  7154 relaxed-mismatches
+00:30:36 │ INFO     │ 
+Computing metrics (lora_r8_full)...
+00:31:32 │ INFO     │ Alignment (strict): 2914/10068 (28.9%)  │  7154 relaxed-mismatches
+00:31:32 │ INFO     │   Computing DER with case endings...
+00:31:33 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Fatha              |Kasratan            — falling back to Levenshtein DER
+00:31:37 │ INFO     │   Computing DER without case endings...
+00:31:38 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Fatha              |Kasratan            — falling back to Levenshtein DER
+00:31:42 │ INFO     │   Computing WER with case endings (aligned subset)...
+00:31:43 │ INFO     │   Computing WER without case endings (aligned subset)...
+00:31:44 │ INFO     │ ✓ Metrics saved: outputs/lora_r8_full_metrics.json
+00:31:44 │ INFO     │ 
+------------------------------------------------------------
+00:31:44 │ INFO     │   LORA_R8_FULL
+00:31:44 │ INFO     │ ------------------------------------------------------------
+00:31:44 │ INFO     │   Examples : 10,068  (aligned: 10,068)
+00:31:44 │ INFO     │   Alignment: 100.0%
+00:31:44 │ INFO     │ 
+00:31:44 │ INFO     │   │ Metric              │ With CE │ Without CE │
+00:31:44 │ INFO     │   ├─────────────────────┼─────────┼────────────┤
+00:31:44 │ INFO     │   │ DER (↓ better)      │ 0.4773  │   0.4773    │
+00:31:44 │ INFO     │   │ WER (↓ better)      │ 0.5656  │   0.5336    │
+00:31:44 │ INFO     │   └─────────────────────┴─────────┴────────────┘
+
+00:31:44 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=16  alpha=32  target_modules=['q', 'v']  data=5000 (5,000)
+────────────────────────────────────────────────────────────────────────────────
+00:31:44 │ INFO     │   LR schedule : steps/epoch=157  total=471  warmup=47 (10 %)
+00:36:45 │ INFO     │ Running formal evaluation via framework inference pipeline...
+01:00:13 │ INFO     │   Predictions saved → outputs/lora_r16_5000_test_preds.txt
+01:01:51 │ INFO     │ Alignment (strict): 407/10068 (4.0%)  │  9661 relaxed-mismatches
+01:01:51 │ INFO     │ 
+Computing metrics (lora_r16_5000)...
+01:03:28 │ INFO     │ Alignment (strict): 407/10068 (4.0%)  │  9661 relaxed-mismatches
+01:03:28 │ INFO     │   Computing DER with case endings...
+01:03:30 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Fatha              |Fatha               — falling back to Levenshtein DER
+01:03:34 │ INFO     │   Computing DER without case endings...
+01:03:35 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Fatha              |Fatha               — falling back to Levenshtein DER
+01:03:39 │ INFO     │   Computing WER with case endings (aligned subset)...
+01:03:40 │ INFO     │   Computing WER without case endings (aligned subset)...
+01:03:42 │ INFO     │ ✓ Metrics saved: outputs/lora_r16_5000_metrics.json
+01:03:42 │ INFO     │ 
+------------------------------------------------------------
+01:03:42 │ INFO     │   LORA_R16_5000
+01:03:42 │ INFO     │ ------------------------------------------------------------
+01:03:42 │ INFO     │   Examples : 10,068  (aligned: 10,068)
+01:03:42 │ INFO     │   Alignment: 100.0%
+01:03:42 │ INFO     │ 
+01:03:42 │ INFO     │   │ Metric              │ With CE │ Without CE │
+01:03:42 │ INFO     │   ├─────────────────────┼─────────┼────────────┤
+01:03:42 │ INFO     │   │ DER (↓ better)      │ 1.3367  │   1.3367    │
+01:03:42 │ INFO     │   │ WER (↓ better)      │ 1.1883  │   1.1510    │
+01:03:42 │ INFO     │   └─────────────────────┴─────────┴────────────┘
+
+01:03:42 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=16  alpha=32  target_modules=['q', 'v']  data=20000 (20,000)
+────────────────────────────────────────────────────────────────────────────────
+01:03:42 │ INFO     │   LR schedule : steps/epoch=625  total=1875  warmup=188 (10 %)
+01:18:12 │ INFO     │ Running formal evaluation via framework inference pipeline...
+01:40:30 │ INFO     │   Predictions saved → outputs/lora_r16_20000_test_preds.txt
+01:41:49 │ INFO     │ Alignment (strict): 731/10068 (7.3%)  │  9337 relaxed-mismatches
+01:41:49 │ INFO     │ 
+Computing metrics (lora_r16_20000)...
+01:43:08 │ INFO     │ Alignment (strict): 731/10068 (7.3%)  │  9337 relaxed-mismatches
+01:43:08 │ INFO     │   Computing DER with case endings...
+01:43:10 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Sukun              |Kasra               — falling back to Levenshtein DER
+01:43:14 │ INFO     │   Computing DER without case endings...
+01:43:15 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Sukun              |Kasra               — falling back to Levenshtein DER
+01:43:19 │ INFO     │   Computing WER with case endings (aligned subset)...
+01:43:20 │ INFO     │   Computing WER without case endings (aligned subset)...
+01:43:22 │ INFO     │ ✓ Metrics saved: outputs/lora_r16_20000_metrics.json
+01:43:22 │ INFO     │ 
+------------------------------------------------------------
+01:43:22 │ INFO     │   LORA_R16_20000
+01:43:22 │ INFO     │ ------------------------------------------------------------
+01:43:22 │ INFO     │   Examples : 10,068  (aligned: 10,068)
+01:43:22 │ INFO     │   Alignment: 100.0%
+01:43:22 │ INFO     │ 
+01:43:22 │ INFO     │   │ Metric              │ With CE │ Without CE │
+01:43:22 │ INFO     │   ├─────────────────────┼─────────┼────────────┤
+01:43:22 │ INFO     │   │ DER (↓ better)      │ 0.8553  │   0.8553    │
+01:43:22 │ INFO     │   │ WER (↓ better)      │ 0.8937  │   0.8565    │
+01:43:22 │ INFO     │   └─────────────────────┴─────────┴────────────┘
+
+01:43:22 │ INFO     │ 
+────────────────────────────────────────────────────────────────────────────────
+Experiment : rank=16  alpha=32  target_modules=['q', 'v']  data=full (80,000)
+────────────────────────────────────────────────────────────────────────────────
+01:43:22 │ INFO     │   LR schedule : steps/epoch=2500  total=7500  warmup=750 (10 %)
+02:34:44 │ INFO     │ Running formal evaluation via framework inference pipeline...
+02:56:13 │ INFO     │   Predictions saved → outputs/lora_r16_full_test_preds.txt
+02:56:48 │ INFO     │ Alignment (strict): 5565/10068 (55.3%)  │  4503 relaxed-mismatches
+02:56:48 │ INFO     │ 
+Computing metrics (lora_r16_full)...
+02:57:22 │ INFO     │ Alignment (strict): 5565/10068 (55.3%)  │  4503 relaxed-mismatches
+02:57:22 │ INFO     │   Computing DER with case endings...
+02:57:23 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Shaddah            |Fatha              |Fatha               — falling back to Levenshtein DER
+02:57:26 │ INFO     │   Computing DER without case endings...
+02:57:28 │ WARNING  │ DER library failed: The chart has the following haraqat which are not found in
+        all possible haraqat: Shaddah            |Fatha              |Fatha               — falling back to Levenshtein DER
+02:57:31 │ INFO     │   Computing WER with case endings (aligned subset)...
+02:57:31 │ INFO     │   Computing WER without case endings (aligned subset)...
+02:57:32 │ INFO     │ ✓ Metrics saved: outputs/lora_r16_full_metrics.json
+02:57:32 │ INFO     │ 
+------------------------------------------------------------
+02:57:32 │ INFO     │   LORA_R16_FULL
+02:57:32 │ INFO     │ ------------------------------------------------------------
+02:57:32 │ INFO     │   Examples : 10,068  (aligned: 10,068)
+02:57:32 │ INFO     │   Alignment: 100.0%
+02:57:32 │ INFO     │ 
+02:57:32 │ INFO     │   │ Metric              │ With CE │ Without CE │
+02:57:32 │ INFO     │   ├─────────────────────┼─────────┼────────────┤
+02:57:32 │ INFO     │   │ DER (↓ better)      │ 0.2577  │   0.2577    │
+02:57:32 │ INFO     │   │ WER (↓ better)      │ 0.3404  │   0.3120    │
+02:57:32 │ INFO     │   └─────────────────────┴─────────┴────────────┘
+
+02:57:32 │ INFO     │ 
+✓ Master matrix saved → outputs/lora_ablation_master_matrix.json
+02:57:32 │ INFO     │ 
+====================================================================================================
+02:57:32 │ INFO     │ FINAL TEST SET COMPARISON: Zero-Shot Baseline vs Multi-Rank LoRA Slices
+02:57:32 │ INFO     │ ====================================================================================================
+02:57:32 │ INFO     │   │ Model Configuration              │ DER w/ CE │ DER w/o CE │ WER w/ CE │ WER w/o CE │
+02:57:32 │ INFO     │   ├──────────────────────────────────┼───────────┼────────────┼───────────┼────────────┤
+02:57:32 │ INFO     │   │ Zero-Shot Baseline               │  0.6173   │   0.5830    │  1.0103   │   1.0103    │
+02:57:32 │ INFO     │   ├──────────────────────────────────┼───────────┼────────────┼───────────┼────────────┤
+02:57:32 │ INFO     │   │ LoRA r=8  |  5000 examples       │  1.3622   │   1.3622    │  1.2811   │   1.2351    │
+02:57:32 │ INFO     │   │  ↳ Δ vs baseline                  │  -120.7%  │   -133.7%   │   -26.8%  │    -22.3%   │
+02:57:32 │ INFO     │   ├──────────────────────────────────┼───────────┼────────────┼───────────┼────────────┤
+02:57:32 │ INFO     │   │ LoRA r=8  | 20000 examples       │  0.9872   │   0.9872    │  0.9761   │   0.9396    │
+02:57:32 │ INFO     │   │  ↳ Δ vs baseline                  │   -59.9%  │    -69.3%   │    +3.4%  │     +7.0%   │
+02:57:32 │ INFO     │   ├──────────────────────────────────┼───────────┼────────────┼───────────┼────────────┤
+02:57:32 │ INFO     │   │ LoRA r=8  |  full examples       │  0.4773   │   0.4773    │  0.5656   │   0.5336    │
+02:57:32 │ INFO     │   │  ↳ Δ vs baseline                  │   +22.7%  │    +18.1%   │   +44.0%  │    +47.2%   │
+02:57:32 │ INFO     │   ├──────────────────────────────────┼───────────┼────────────┼───────────┼────────────┤
+02:57:32 │ INFO     │   │ LoRA r=16 |  5000 examples       │  1.3367   │   1.3367    │  1.1883   │   1.1510    │
+02:57:32 │ INFO     │   │  ↳ Δ vs baseline                  │  -116.5%  │   -129.3%   │   -17.6%  │    -13.9%   │
+02:57:32 │ INFO     │   ├──────────────────────────────────┼───────────┼────────────┼───────────┼────────────┤
+02:57:32 │ INFO     │   │ LoRA r=16 | 20000 examples       │  0.8553   │   0.8553    │  0.8937   │   0.8565    │
+02:57:32 │ INFO     │   │  ↳ Δ vs baseline                  │   -38.6%  │    -46.7%   │   +11.5%  │    +15.2%   │
+02:57:32 │ INFO     │   ├──────────────────────────────────┼───────────┼────────────┼───────────┼────────────┤
+02:57:32 │ INFO     │   │ LoRA r=16 |  full examples       │  0.2577   │   0.2577    │  0.3404   │   0.3120    │
+02:57:32 │ INFO     │   │  ↳ Δ vs baseline                  │   +58.3%  │    +55.8%   │   +66.3%  │    +69.1%   │
+02:57:32 │ INFO     │   └──────────────────────────────────┴───────────┴────────────┴───────────┴────────────┘
+

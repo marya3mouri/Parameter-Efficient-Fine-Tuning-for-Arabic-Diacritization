@@ -1,0 +1,20 @@
+{
+  "rank": 8,
+  "alpha": 16,
+  "target_modules": [
+    "q",
+    "v"
+  ],
+  "train_size": 5000,
+  "train_loss": 5.10852,
+  "eval_loss": 0.94936,
+  "runtime_min": 4.25,
+  "warmup_steps": 47,
+  "total_steps": 471,
+  "der_with_ce": 1.3622,
+  "der_without_ce": 1.3622,
+  "wer_with_ce": 1.2811,
+  "wer_without_ce": 1.2351,
+  "n_aligned": 10068,
+  "alignment_rate": 1.0
+}

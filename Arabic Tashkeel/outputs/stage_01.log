@@ -1,0 +1,51 @@
+19:17:26 │ INFO     │ ======================================================================
+19:17:26 │ INFO     │ STAGE 1: Zero-Shot Baseline Evaluation
+19:17:26 │ INFO     │ Model:       UBC-NLP/AraT5v2-base-1024
+19:17:26 │ INFO     │ Device:      cuda
+19:17:26 │ INFO     │ Batch size:  16
+19:17:26 │ INFO     │ Max src len: 512
+19:17:26 │ INFO     │ Max tgt len: 512
+19:17:26 │ INFO     │ ======================================================================
+19:17:26 │ INFO     │ GPU[0] NVIDIA A100-SXM4-80GB │ 6/81920 MB (0% util)
+19:17:26 │ INFO     │ Loaded 10068 references and 10068 sources
+19:17:26 │ INFO     │ Task prefix 'تشكيل: ' prepended to all 10068 inputs
+19:17:26 │ INFO     │ 
+[1/4] Loading model...
+19:17:31 │ INFO     │ ✓ Loaded baseline model: UBC-NLP/AraT5v2-base-1024 (367.5M params) → cuda
+19:17:31 │ INFO     │ 
+[2/4] Running inference...
+19:21:19 │ INFO     │ ✓ Predictions saved: outputs/baseline_preds.txt
+19:21:19 │ INFO     │ 
+[3/4] Checking alignment...
+19:21:26 │ INFO     │ Alignment (strict): 691/10068 (6.9%)  │  9377 relaxed-mismatches
+19:21:26 │ INFO     │ 
+[4/4] Computing metrics...
+19:21:26 │ INFO     │ 
+Computing metrics (baseline)...
+19:21:32 │ INFO     │ Alignment (strict): 691/10068 (6.9%)  │  9377 relaxed-mismatches
+19:21:32 │ INFO     │   Computing DER with case endings...
+19:21:33 │ INFO     │   Computing DER without case endings...
+19:21:35 │ INFO     │   Computing WER with case endings (aligned subset)...
+19:21:36 │ INFO     │   Computing WER without case endings (aligned subset)...
+19:21:36 │ INFO     │ ✓ Metrics saved: outputs/baseline_metrics.json
+19:21:36 │ INFO     │ 
+------------------------------------------------------------
+19:21:36 │ INFO     │   BASELINE
+19:21:36 │ INFO     │ ------------------------------------------------------------
+19:21:36 │ INFO     │   Examples : 10,068  (aligned: 10,068)
+19:21:36 │ INFO     │   Alignment: 100.0%
+19:21:36 │ INFO     │ 
+19:21:36 │ INFO     │   │ Metric              │ With CE │ Without CE │
+19:21:36 │ INFO     │   ├─────────────────────┼─────────┼────────────┤
+19:21:36 │ INFO     │   │ DER (↓ better)      │ 0.6173  │   0.5830    │
+19:21:36 │ INFO     │   │ WER (↓ better)      │ 1.0103  │   1.0103    │
+19:21:36 │ INFO     │   └─────────────────────┴─────────┴────────────┘
+
+19:21:36 │ INFO     │ ✓ Baseline metrics saved: outputs/baseline_metrics.json
+19:21:36 │ INFO     │ 
+======================================================================
+19:21:36 │ INFO     │ ✓ STAGE 1 COMPLETE
+19:21:36 │ INFO     │ ======================================================================
+19:21:36 │ INFO     │ 
+Next step: python stage_02_full_finetune.py
+

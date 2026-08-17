@@ -1,0 +1,122 @@
+{
+  "lora_r8_5000": {
+    "rank": 8,
+    "alpha": 16,
+    "target_modules": [
+      "q",
+      "v"
+    ],
+    "train_size": 5000,
+    "train_loss": 5.10852,
+    "eval_loss": 0.94936,
+    "runtime_min": 4.25,
+    "warmup_steps": 47,
+    "total_steps": 471,
+    "der_with_ce": 1.3622,
+    "der_without_ce": 1.3622,
+    "wer_with_ce": 1.2811,
+    "wer_without_ce": 1.2351,
+    "n_aligned": 10068,
+    "alignment_rate": 1.0
+  },
+  "lora_r8_20000": {
+    "rank": 8,
+    "alpha": 16,
+    "target_modules": [
+      "q",
+      "v"
+    ],
+    "train_size": 20000,
+    "train_loss": 2.8828,
+    "eval_loss": 0.58308,
+    "runtime_min": 13.42,
+    "warmup_steps": 188,
+    "total_steps": 1875,
+    "der_with_ce": 0.9872,
+    "der_without_ce": 0.9872,
+    "wer_with_ce": 0.9761,
+    "wer_without_ce": 0.9396,
+    "n_aligned": 10068,
+    "alignment_rate": 1.0
+  },
+  "lora_r8_full": {
+    "rank": 8,
+    "alpha": 16,
+    "target_modules": [
+      "q",
+      "v"
+    ],
+    "train_size": 80000,
+    "train_loss": 1.72186,
+    "eval_loss": 0.37875,
+    "runtime_min": 49.96,
+    "warmup_steps": 750,
+    "total_steps": 7500,
+    "der_with_ce": 0.4773,
+    "der_without_ce": 0.4773,
+    "wer_with_ce": 0.5656,
+    "wer_without_ce": 0.5336,
+    "n_aligned": 10068,
+    "alignment_rate": 1.0
+  },
+  "lora_r16_5000": {
+    "rank": 16,
+    "alpha": 32,
+    "target_modules": [
+      "q",
+      "v"
+    ],
+    "train_size": 5000,
+    "train_loss": 4.45586,
+    "eval_loss": 0.82751,
+    "runtime_min": 4.54,
+    "warmup_steps": 47,
+    "total_steps": 471,
+    "der_with_ce": 1.3367,
+    "der_without_ce": 1.3367,
+    "wer_with_ce": 1.1883,
+    "wer_without_ce": 1.151,
+    "n_aligned": 10068,
+    "alignment_rate": 1.0
+  },
+  "lora_r16_20000": {
+    "rank": 16,
+    "alpha": 32,
+    "target_modules": [
+      "q",
+      "v"
+    ],
+    "train_size": 20000,
+    "train_loss": 2.46376,
+    "eval_loss": 0.48233,
+    "runtime_min": 14.03,
+    "warmup_steps": 188,
+    "total_steps": 1875,
+    "der_with_ce": 0.8553,
+    "der_without_ce": 0.8553,
+    "wer_with_ce": 0.8937,
+    "wer_without_ce": 0.8565,
+    "n_aligned": 10068,
+    "alignment_rate": 1.0
+  },
+  "lora_r16_full": {
+    "rank": 16,
+    "alpha": 32,
+    "target_modules": [
+      "q",
+      "v"
+    ],
+    "train_size": 80000,
+    "train_loss": 1.41106,
+    "eval_loss": 0.25241,
+    "runtime_min": 50.91,
+    "warmup_steps": 750,
+    "total_steps": 7500,
+    "der_with_ce": 0.2577,
+    "der_without_ce": 0.2577,
+    "wer_with_ce": 0.3404,
+    "wer_without_ce": 0.312,
+    "n_aligned": 10068,
+    "alignment_rate": 1.0
+  }
+}

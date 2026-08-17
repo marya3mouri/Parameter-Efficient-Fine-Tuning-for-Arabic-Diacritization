@@ -1,0 +1,12 @@
+{
+  "train_count": 80000,
+  "val_count": 5000,
+  "test_count": 5000,
+  "checks": {
+    "non_empty": "PASS",
+    "diacritics": "100.0%",
+    "skeleton_match": "PASS",
+    "source_clean": "PASS"
+  },
+  "overall": "PASS"
+}

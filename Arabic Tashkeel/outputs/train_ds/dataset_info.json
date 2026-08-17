@@ -1,0 +1,47 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "sadeed_tashkeela",
+  "dataset_size": 1430112139,
+  "description": "",
+  "download_size": 584628188,
+  "features": {
+    "target": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "source": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 2014740327,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 1427325539,
+      "num_examples": 1042698,
+      "shard_lengths": [
+        365566,
+        364566,
+        312566
+      ],
+      "dataset_name": "sadeed_tashkeela"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 2786600,
+      "num_examples": 2485,
+      "dataset_name": "sadeed_tashkeela"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "r": 8,
+  "lora_alpha": 16,
+  "max_steps": 2000,
+  "eval_loss": 0.52271,
+  "train_loss": 2.416552,
+  "runtime_min": 17.51,
+  "tashkeel_prefix": "\u062a\u0634\u0643\u064a\u0644: ",
+  "ablation_n": 50000,
+  "batch_size": 16,
+  "grad_accum": 2
+}

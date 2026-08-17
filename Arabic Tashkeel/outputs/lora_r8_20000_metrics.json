@@ -1,0 +1,10 @@
+{
+  "tag": "lora_r8_20000",
+  "n_examples": 10068,
+  "n_aligned": 10068,
+  "alignment_rate": 1.0,
+  "der_with_ce": 0.9872,
+  "der_without_ce": 0.9872,
+  "wer_with_ce": 0.9761,
+  "wer_without_ce": 0.9396
+}

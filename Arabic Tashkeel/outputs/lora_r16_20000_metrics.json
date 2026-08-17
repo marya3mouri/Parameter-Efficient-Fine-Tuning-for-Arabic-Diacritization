@@ -1,0 +1,10 @@
+{
+  "tag": "lora_r16_20000",
+  "n_examples": 10068,
+  "n_aligned": 10068,
+  "alignment_rate": 1.0,
+  "der_with_ce": 0.8553,
+  "der_without_ce": 0.8553,
+  "wer_with_ce": 0.8937,
+  "wer_without_ce": 0.8565
+}
